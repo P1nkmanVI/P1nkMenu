@@ -1,13 +1,13 @@
 <p align="center"><img src="images/p1nkmenu/Dueto.png" width="100%" alt="P1nkMenu Dueto · PikmanVI"></p>
 
-<p align="center"><a href="https://t.me/p1nkmanVI"><img src="https://img.shields.io/badge/TELEGRAM-P1nkmanVI-ff1680?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Abrir Telegram de P1nkmanVI"></a></p>
 
-<p align="center"><a href="https://t.me/p1nkmanVI"><strong>Telegram · P1nkmanVI</strong></a></p>
+
+
 
 
 <p align="center"><strong>Seu menu para o modo história, com a identidade P1nkMenu.</strong></p>
 
-<p align="center"><a href="https://github.com/P1nkmanVI/P1nkMenu/releases/latest"><img src="https://img.shields.io/badge/BAIXAR-P1nkMenu-ff1680?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Baixar a versão mais recente"></a></p>
+<p align="center"><a href="https://github.com/P1nkmanVI/P1nkMenu/releases/latest"><img src="https://img.shields.io/badge/BAIXAR-P1nkMenu-ff1680?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Baixar a versão mais recente"></a>　<a href="https://t.me/p1nkmanVI"><img src="https://img.shields.io/badge/TELEGRAM-P1nkmanVI-ff1680?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Abrir Telegram de P1nkmanVI"></a></p>
 
 <p align="center"><a href="https://github.com/P1nkmanVI/P1nkMenu/releases/latest"><strong>Baixar a versão mais recente</strong></a> · <a href="#um-passeio-pelo-dueto">Ver o menu</a> · <a href="#guia-das-14-categorias">Categorias</a> · <a href="#comandos-padrão">Controles</a></p>
 
