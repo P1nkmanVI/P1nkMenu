@@ -1,5 +1,16 @@
 <p align="center"><img src="images/p1nkmenu/Dueto.png" width="100%" alt="P1nkMenu Dueto · PikmanVI"></p>
 
+<p align="center"><strong>Seu menu para o modo história, com a identidade P1nkMenu.</strong></p>
+
+<p align="center"><a href="https://github.com/P1nkmanVI/P1nkMenu/releases/latest"><img src="https://img.shields.io/badge/BAIXAR-P1nkMenu-ff1680?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Baixar a versão mais recente"></a></p>
+
+<p align="center"><a href="https://github.com/P1nkmanVI/P1nkMenu/releases/latest"><strong>Baixar a versão mais recente</strong></a> · <a href="#um-passeio-pelo-dueto">Ver o menu</a> · <a href="#guia-das-14-categorias">Categorias</a> · <a href="#comandos-padrão">Controles</a></p>
+
+<p align="center">Windows x64 · Modo história · Teclado e controle</p>
+
+---
+
+
 <p align="center"><a href="README.md"><b>Português (BR)</b></a>　·　<a href="README.en.md">English</a>　·　<a href="README.zh-CN.md">简体中文</a></p>
 
 # P1nkMenu · Trainer para modo história no Windows
